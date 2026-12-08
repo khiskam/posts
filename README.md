@@ -1,24 +1,24 @@
 # POSTS
 
-## Установка модулей
+## Install dependencies
 
 ```
 yarn
 ```
 
-## Запуск в dev-режиме
+## Run the development server
 
 ```
 yarn dev
 ```
 
-Приложение будет доступно по адресу **http://localhost:3000**
+Open **http://localhost:3000** to view the app.
 
-## Сборка и предварительный просмотр
+## Build and preview
 
 ```
 yarn build
 yarn start
 ```
 
-Приложение будет доступно по адресу **http://localhost:3000**
+Open **http://localhost:3000** to view the app.
